@@ -9,9 +9,12 @@ Context: Group
 * value[x] only code
 * valueCode 1..
 * valueCode from http://hl7.org/fhir/uv/xver/ValueSet/R5-characteristic-combination-for-R4 (required)
+//R5* valueCode from http://hl7.org/fhir/ValueSet/characteristic-combination (required)
   * ^short = "all-of | any-of | at-least | at-most | statistical | net-effect | dataset"
 * valueCode ^requirements = "USDM: to-be-specified.to-be-specified"
 
+
+// R4 only: Group.description is native in FHIR R5
 Extension: GroupDescription
 Id: group-description
 Title: "Group Description"
@@ -21,6 +24,8 @@ Context: Group
 * value[x] only markdown
 * valueMarkdown 1..
 * valueMarkdown ^requirements = "USDM: ExpectedResponse.label"
+
+
 
 Extension: GroupCharacteristicDescription
 Id: group-characteristic-description
