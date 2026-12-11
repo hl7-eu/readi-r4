@@ -64,6 +64,7 @@ parameters: # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+P
   translation-sources: input/translations
 
 
+
 resources:
   Bundle/readi-sample-1-r4:
     name: READI sample study NCT01444456 (R4)
